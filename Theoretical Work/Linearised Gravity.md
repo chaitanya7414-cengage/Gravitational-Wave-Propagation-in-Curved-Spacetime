@@ -204,7 +204,6 @@ $$
 Substituting the linearised Christoffel symbols,
 
 $$
-\begin{aligned}
 R^\rho{}_{\sigma\mu\nu}
 =\frac{1}{2}\Big[&
 \partial_\mu\partial_\sigma h^\rho{}_\nu
@@ -213,8 +212,6 @@ R^\rho{}_{\sigma\mu\nu}
 &-\partial_\nu\partial_\sigma h^\rho{}_\mu
 -\partial_\nu\partial_\mu h^\rho{}_\sigma
 +\partial_\nu\partial^\rho h_{\mu\sigma}
-\Big].
-\end{aligned}
 $$
 
 For a sufficiently smooth perturbation, partial derivatives commute:
