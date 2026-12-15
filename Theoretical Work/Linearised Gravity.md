@@ -235,16 +235,14 @@ For a sufficiently smooth perturbation, partial derivatives commute:
 
 $$
 \partial_\mu\partial_\nu h_{\rho\sigma}
-=
-\partial_\nu\partial_\mu h_{\rho\sigma}.
+= \partial_\nu\partial_\mu h_{\rho\sigma}.
 $$
 
 Therefore,
 
 $$
 \partial_\mu\partial_\nu h^\rho{}_\sigma
--
-\partial_\nu\partial_\mu h^\rho{}_\sigma
+-\partial_\nu\partial_\mu h^\rho{}_\sigma
 =0.
 $$
 
