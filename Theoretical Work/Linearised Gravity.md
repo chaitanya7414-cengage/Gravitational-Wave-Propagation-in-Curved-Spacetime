@@ -251,16 +251,16 @@ The first and fourth terms cancel.
 Hence, the resulting linearised Riemann curvature tensor is
 
 $$
-\begin{aligned}
-R^\rho{}_{\sigma\mu\nu}
-=\frac{1}{2}\Big(
-&\partial_\mu\partial_\sigma h^\rho{}_\nu
--\partial_\nu\partial_\sigma h^\rho{}_\mu\\
-&-\partial_\mu\partial^\rho h_{\nu\sigma}
+R^\rho{}_{\sigma\mu\nu}=
+\frac{1}{2}
+\left(
+\partial_\mu\partial_\sigma h^\rho{}_\nu
+-\partial_\nu\partial_\sigma h^\rho{}_\mu
+-\partial_\mu\partial^\rho h_{\nu\sigma}
 +\partial_\nu\partial^\rho h_{\mu\sigma}
-\Big)
-\end{aligned}
+\right).
 $$
+
 ---
 
 ## 4. Linearised Ricci Tensor and Ricci Scalar
