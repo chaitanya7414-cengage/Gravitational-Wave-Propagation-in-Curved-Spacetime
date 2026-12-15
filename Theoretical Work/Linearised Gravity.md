@@ -251,7 +251,6 @@ The first and fourth terms cancel.
 Hence, the resulting linearised Riemann curvature tensor is
 
 $$
-\boxed{
 \begin{aligned}
 R^\rho{}_{\sigma\mu\nu}
 =\frac{1}{2}\Big(
@@ -259,9 +258,8 @@ R^\rho{}_{\sigma\mu\nu}
 -\partial_\nu\partial_\sigma h^\rho{}_\mu\\
 &-\partial_\mu\partial^\rho h_{\nu\sigma}
 +\partial_\nu\partial^\rho h_{\mu\sigma}
-\Big).
+\Big)
 \end{aligned}
-}
 $$
 ---
 
