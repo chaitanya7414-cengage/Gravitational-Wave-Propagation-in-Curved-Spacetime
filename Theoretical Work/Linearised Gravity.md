@@ -185,13 +185,13 @@ R^\rho{}_{\sigma\mu\nu}
 \end{aligned}
 $$
 
-We already know that
+We already know that the linearised Christoffel symbols are first order in the metric perturbation:
 
 $$
 \Gamma^\rho_{\mu\nu}=O(\partial h).
 $$
 
-Therefore, products of Christoffel symbols are second order in the perturbation and can be discarded.
+Therefore, products of Christoffel symbols are second order in the perturbation, $O(h^2)$, and can be discarded in the linearised approximation.
 
 Thus,
 
@@ -201,17 +201,34 @@ R^\rho{}_{\sigma\mu\nu}
 -\partial_\nu\Gamma^\rho_{\mu\sigma}.
 $$
 
-Substituting the linearised Christoffel symbols,
+### Substitution of Linearised Christoffel Symbols
+
+Recall that
 
 $$
+\Gamma^\rho_{\mu\nu}
+=\frac{1}{2}
+\left(
+\partial_\mu h^\rho{}_\nu
++\partial_\nu h^\rho{}_\mu
+-\partial^\rho h_{\mu\nu}
+\right).
+$$
+
+Substituting into the expression for the Riemann tensor,
+
+$$
+\begin{aligned}
 R^\rho{}_{\sigma\mu\nu}
 =\frac{1}{2}\Big[&
-\partial_\mu\partial_\sigma h^\rho{}_\nu
-+\partial_\mu\partial_\nu h^\rho{}_\sigma
+\partial_\mu\partial_\nu h^\rho{}_\sigma
++\partial_\mu\partial_\sigma h^\rho{}_\nu
 -\partial_\mu\partial^\rho h_{\nu\sigma}\\
-&-\partial_\nu\partial_\sigma h^\rho{}_\mu
--\partial_\nu\partial_\mu h^\rho{}_\sigma
+&-\partial_\nu\partial_\mu h^\rho{}_\sigma
+-\partial_\nu\partial_\sigma h^\rho{}_\mu
 +\partial_\nu\partial^\rho h_{\mu\sigma}
+\Big].
+\end{aligned}
 $$
 
 For a sufficiently smooth perturbation, partial derivatives commute:
@@ -222,9 +239,18 @@ $$
 \partial_\nu\partial_\mu h_{\rho\sigma}.
 $$
 
-Hence, the second and fifth terms cancel.
+Therefore,
 
-The resulting linearised Riemann curvature tensor is
+$$
+\partial_\mu\partial_\nu h^\rho{}_\sigma
+-
+\partial_\nu\partial_\mu h^\rho{}_\sigma
+=0.
+$$
+
+The first and fourth terms cancel.
+
+Hence, the resulting linearised Riemann curvature tensor is
 
 $$
 \boxed{
@@ -239,7 +265,6 @@ R^\rho{}_{\sigma\mu\nu}
 \end{aligned}
 }
 $$
-
 ---
 
 ## 4. Linearised Ricci Tensor and Ricci Scalar
