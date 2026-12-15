@@ -557,23 +557,3 @@ Its solutions propagate at the speed $c$, the speed of light.
 Thus, **gravitational perturbations in vacuum propagate as waves at the speed of light in linearised general relativity.**
 
 ---
-
-## 8. Summary of Important Results
-
-The principal equations derived in this document are collected below.
-
-| Quantity | Linearised expression |
-|---|---|
-| Perturbed metric | $g_{\mu\nu}=\eta_{\mu\nu}+h_{\mu\nu}$ |
-| Inverse metric | $g^{\mu\nu}=\eta^{\mu\nu}-h^{\mu\nu}$ |
-| Christoffel symbols | $\Gamma^\rho_{\mu\nu}=\frac12(\partial_\mu h^\rho{}_\nu+\partial_\nu h^\rho{}_\mu-\partial^\rho h_{\mu\nu})$ |
-| Ricci tensor | $R_{\mu\nu}^{(1)}=\frac12(\partial_\rho\partial_\mu h^\rho{}_\nu+\partial_\rho\partial_\nu h^\rho{}_\mu-\Box h_{\mu\nu}-\partial_\mu\partial_\nu h)$ |
-| Ricci scalar | $R^{(1)}=\partial_\mu\partial_\nu h^{\mu\nu}-\Box h$ |
-| Trace-reversed perturbation | $\bar h_{\mu\nu}=h_{\mu\nu}-\frac12\eta_{\mu\nu}h$ |
-| Lorenz gauge | $\partial_\mu\bar h^{\mu\nu}=0$ |
-| Linearised field equation | $\Box\bar h_{\mu\nu}=-\frac{16\pi G}{c^4}T_{\mu\nu}$ |
-| Vacuum wave equation | $\Box\bar h_{\mu\nu}=0$ |
-
----
-
-**Next step:** The vacuum wave equation provides the starting point for studying gravitational wave solutions, plane waves, polarization states, transverse-traceless (TT) gauge, and gravitational wave propagation.
